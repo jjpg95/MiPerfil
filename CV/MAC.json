@@ -454,6 +454,17 @@
             "type": "technology"
           }
         ]
+      },
+      {
+        "studyType": "certification",
+        "degreeAchieved": false,
+        "name": "EF SET English Certificate 52/100 (B2 Upper Intermediate)",
+        "startDate": "2026-11-01",
+        "institution": {
+          "name": "EF SET (EF Education First)",
+          "description": "Test de 90 min de las 4 destrezas: global 52/100 (B2); comprensión B2, conversación B1, en mejora con clases semanales con tutor.",
+          "URL": "https://cert.efset.org/nQfx5u"
+        }
       }
     ],
     "softSkills": [
