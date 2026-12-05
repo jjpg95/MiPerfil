@@ -187,7 +187,7 @@
       },
       {
         "details": {
-          "name": "Accounting Suite",
+          "name": "Caja",
           "description": "App de contabilidad para pequeños negocios. NestJS, PostgreSQL, Next.js (proyecto propio). Demo pública en vivo, solo lectura y con datos sintéticos.",
           "URL": "https://demo-accounting.jjpg.dev"
         },
@@ -567,7 +567,7 @@
     "goodPractices": "- Testing: en los proyectos de frontend de Grupie, que no tenían tests, implanté la práctica y llevé la cobertura de 0 % a más del 75 %; además, monté desde cero la suite e2e con Playwright. En mi stack: Jest, PHPUnit y Playwright.\n- Revisión de código sistemática y pair programming.\n- CI/CD: propuse e implementé el primer pipeline de CI/CD en GitLab de Tigloo, sustituyendo un despliegue manual que exigía repetir el cambio a mano en 4 máquinas.\n- Desarrollo asistido por IA con verificación en varias capas: revisión automatizada por un agente independiente, revisión manual y code review del equipo antes de integrar.\n- Funcionalidades detrás de feature flags, validadas con experimentos A/B.\n- Metodologías: Scrum y Kanban.",
     "projects": [
       {
-        "name": "Accounting Suite"
+        "name": "Caja"
       },
       {
         "name": "Curio"
