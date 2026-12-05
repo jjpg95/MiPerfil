@@ -263,18 +263,6 @@
       },
       {
         "skill": {
-          "name": "Docker",
-          "type": "technology"
-        }
-      },
-      {
-        "skill": {
-          "name": "Elasticsearch",
-          "type": "technology"
-        }
-      },
-      {
-        "skill": {
           "name": "Fastify",
           "type": "technology"
         }
@@ -318,6 +306,12 @@
       {
         "skill": {
           "name": "Jest",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Jira",
           "type": "technology"
         }
       },
@@ -407,7 +401,19 @@
       },
       {
         "skill": {
+          "name": "TestingLibrary",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
           "name": "TypeScript",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Vitest",
           "type": "technology"
         }
       },
